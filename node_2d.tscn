@@ -13,5 +13,5 @@ offset_bottom = 40.0
 script = ExtResource("1_wtcfe")
 
 [node name="Sprite2D" type="Sprite2D" parent="."]
-position = Vector2(80, 73)
+position = Vector2(111, 90)
 texture = ExtResource("2_dlgbx")
